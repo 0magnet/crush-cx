@@ -54,5 +54,6 @@ crush run "Have cx-agent write and run squares.cx in a new sandbox, and show its
 ```
 
 Like every Crush plugin, `cx.sh` runs with your permissions when Crush
-starts. Read it first: it only adds the two MCP servers and the skill
-folder.
+starts. Read it first: it only adds the two MCP servers and writes the skill
+to `~/.cache/crush-cx/skills` (Crush installs only the .sh files of a
+plugin repository, so the skill text is inside `cx.sh`).
